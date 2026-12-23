@@ -28,6 +28,7 @@ figure{margin:0}#dots{display:grid;grid-template-columns:repeat(25,1fr);gap:clam
 figcaption{margin-top:16px;font-size:16px;max-width:52ch}
 .stripe{height:26px;background:linear-gradient(#15130c,#15130c) 0 5px/100% 6px no-repeat,linear-gradient(#15130c,#15130c) 0 16px/100% 6px no-repeat,var(--sun)}
 @media(max-width:680px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav{flex-wrap:nowrap;justify-content:space-between;gap:8px;font-size:clamp(14.5px,4.2vw,17px)}.go{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:clamp(14px,4vw,16px)}.go a{justify-content:center;padding:0 6px;white-space:nowrap}}
 </style>
 <header class="band sun hero"><div class="in">
 <nav aria-label="Sections"><a href="#software">Software</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></nav>
@@ -107,7 +108,7 @@ dl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:8px 20px;
 </main>
 
 <div class="stripe" aria-hidden="true"></div>
-<style>.ct{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:20px;font-size:18px;font-weight:650}.ct a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}</style>
+<style>.ct{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:20px;font-size:18px;font-weight:650}.ct a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}@media(max-width:480px){.ct a:first-child{flex-basis:100%}}</style>
 <footer class="band sun" id="contact"><div class="in">
 <h2>Contact</h2>
 <p>I'm open to remote AI training and software work, and to research, NGO, HR and events roles. I speak English and Igbo.</p>
